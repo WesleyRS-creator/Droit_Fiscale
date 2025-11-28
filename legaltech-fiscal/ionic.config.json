@@ -1,0 +1,7 @@
+{
+  "name": "legaltech-fiscal",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "vue-vite"
+}

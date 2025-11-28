@@ -1,0 +1,53 @@
+☐ Front
+    ✔ liste des déclarations @done(25-11-27 19:59)
+    ✔ Détails déclarations(en fonction du type d'impôt) @done(25-11-27 19:59)
+    ✔ Formulaires déclarations(en fonction du type d'impôt) @done(25-11-27 19:59)
+☐ Back
+    ☐ Créer les tables
+        ☐ impôts
+        ☐ typeImpôts
+        ☐ statutImpôt
+    ☐ Créer les models
+        ☐ impôts(classe mère)
+            ☐ Contrôle par set et contructeur
+        ☐ impôtsFille(TVA)
+            ☐ Contrôle par set et contructeur
+    ☐ Créer les dao
+        ☐ boolean insert(Impot i)
+        ☐ Impot[] getAll/List<impot> getAll
+        ☐ Impot getById(String id)
+    ☐ créer utils
+        ☐ Impot convertJSONToImpot(String JSON) throws ImpotException {
+            try {
+                Impot newImpot = new Impot(JSON)
+                String idTYpeImpot = newImpot.getIdTypeImpot()
+                switch(idTypeImpot):
+                    case ConditionTVA :
+                        print("impot TVA")
+                        ImpotTVA newTVA = 
+                        break
+
+                    case ConditionIRSA :
+                        print("impot IRSA")
+
+                        break
+
+                    case default
+            }
+            return Impot
+        }
+    ☐ Créer services
+        ☐ boolean insertImpot(String JSON) throws Exception {
+            try
+                Impot newImpot = util.convertJSONToImpot(JSON)
+                newImpot.save()
+            catch
+                throw e
+        }
+
+    ☐ créer les controllers(exposé url)
+        URL
+        T function() {
+            service.insertImpot
+        }
+            

@@ -1,0 +1,92 @@
+☐ Création des components
+    ✔ fondation Component @done(25-11-27 04:54)
+        ✔ SimulationComponent @done(25-11-26 21:16)
+        ✔ ValidationBordereauComponent @done(25-11-27 04:49)
+        ✔ EditableTableComponent @done(25-11-27 04:51)
+        ✔ UploadComponent @done(25-11-27 04:52)
+        ✔ FileViewerComponent @done(25-11-27 04:53)
+        ✔ PdfViewerComponent @done(25-11-27 04:54)
+
+    ✔ Dashboard Component @done(25-11-27 04:54)
+        ✔ FiltersDashboardComponent @done(25-11-26 21:15)
+        ✔ DeclarationStatusCardsComponent @done(25-11-26 21:15)
+        ✔ CreateDeclarationButtonComponent @done(25-11-26 21:15)
+        ✔ FiscalAlertsComponent @done(25-11-27 04:43)
+
+    ✔ Tables & List Component @done(25-11-27 05:10)
+        ✔ TableDeclarationsComponent @done(25-11-27 04:58)
+        ✔ DeclarationsFiltersComponent @done(25-11-27 05:07)
+        ✔ TableBordereauxComponent @done(25-11-27 05:09)
+
+    ☐ Specialised Component
+        ☐ FormRetenuesComponent
+        ☐ JustificatifAssociationComponent
+        ☐ DeclarationDetailComponent
+        ☐ BordereauDetailComponent
+
+    ☐ Search Component
+        ☐ SearchTaxFiltersComponent
+        ☐ SearchPeriodFiltersComponent
+        ☐ SearchAmountFiltersComponent
+        ☐ SearchKeywordFiltersComponent
+
+
+
+
+☐ Création des pages
+    ☐ Module Déclarations fiscales (Dashboard)
+        ☐ Créer la page Dashboard Déclarations
+        ☐ Ajouter filtres (année, mois, type d’impôt) (component)
+        ☐ Afficher états des déclarations (À faire / En cours / Soumise / Payée) (component)
+        ☐ Ajouter bouton "Créer une déclaration" (component)
+        ☐ Intégrer alertes d’échéances fiscales (component)
+
+    ☐ TVA
+        ☐ Page TVA – Saisie
+        ☐ Page TVA – Simulation (utilise SimulationComponent)
+        ☐ Page TVA – Validation & Génération bordereau (utilise ValidationBordereauComponent)
+
+    ☐ IRSA
+        ☐ Page IRSA – Saisie
+        ☐ Page IRSA – Simulation (component SimulationComponent)
+        ☐ Page IRSA – Validation & Génération bordereau (component ValidationBordereauComponent)
+
+    ☐ Retenues (RLS, IRL, IRCM)
+        ☐ Page Retenues – Saisie (component FormRetenues)
+        ☐ Page Retenues – Simulation (SimulationComponent)
+        ☐ Page Retenues – Validation & Bordereau (ValidationBordereauComponent)
+
+    ☐ IS / IR (Impôt sur les bénéfices)
+        ☐ Page IS/IR – Saisie
+        ☐ Page IS/IR – Simulation (SimulationComponent)
+        ☐ Page IS/IR – Validation & Bordereau (ValidationBordereauComponent)
+
+    ☐ Déclarations foncières (IFPB)
+        ☐ Page IFPB – Saisie
+        ☐ Page IFPB – Simulation (SimulationComponent)
+        ☐ Page IFPB – Validation & Bordereau (ValidationBordereauComponent)
+
+    ☐ Bordereaux de paiement
+        ☐ Page liste des bordereaux générés (component TableBordereaux)
+        ☐ Page détail d’un bordereau (component BordereauDetail)
+        ☐ Téléchargement PDF bordereau (component PdfViewer)
+
+    ☐ Historique des déclarations
+        ☐ Page Historique (liste) (component TableDeclarations + Filters)
+        ☐ Page Détails d’une déclaration (component DeclarationDetail)
+
+    ☐ Pièces justificatives
+        ☐ Page Upload des justificatifs (component Upload)
+        ☐ Association justificatif ↔ déclaration (component)
+        ☐ Page visualisation / suppression des fichiers (component FileViewer)
+
+    ☐ Recherche fiscale
+        ☐ Recherche par impôt (component Filters)
+        ☐ Recherche par période (component)
+        ☐ Recherche par montant (component)
+        ☐ Recherche par mot-clé (component)
+
+    ☐ Paramètres fiscaux (optionnel)
+        ☐ Page gestion des taux d’impôts
+        ☐ Page gestion des seuils légaux
+        ☐ Mise à jour manuelle / automatique (component EditableTable)

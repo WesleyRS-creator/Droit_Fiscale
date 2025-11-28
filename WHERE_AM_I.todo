@@ -1,0 +1,18 @@
+☐ identifier le bug qui empêche mon navigateur de passer à la vue des détails
+☐ corriger les dropdown, intégrer les components officiel ionic
+
+
+☐ Bordereaux :
+    facture de paiment  chaque type d'impots<
+    Impots.mg
+
+☐ Simulation fiscale
+    ☐ ->déclaration d'une valeur(X Ar), combien je dois payer pour Y TypeImpot si j'ai cette déclaration ?
+
+
+    | Statut            | Signification                                                                  |
+| ----------------- | ------------------------------------------------------------------------------ |
+| **Non déclarée**  | L’utilisateur doit encore faire la déclaration. Rien n’a été commencé.         |
+| **En attente**    | Déclaration commencée mais pas finalisée (brouillon ou validation incomplète). |
+| **Non commencée** | Période future pas encore ouverte pour déclaration.                            |
+| **Déclarée**      | Déclaration envoyée et terminée.                                               |

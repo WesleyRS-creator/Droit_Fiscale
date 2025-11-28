@@ -1,0 +1,18 @@
+[
+  {
+    "id": 1,
+    "type": "TVA",
+    "periode": "2025-01",
+    "referenceClient": "FACT-001",
+    "status": "À faire",
+    "montant": 210
+  },
+  {
+    "id": 2,
+    "type": "IRSA",
+    "periode": "2025-01",
+    "referenceClient": "EMP-002",
+    "status": "Soumise",
+    "montant": 500
+  }
+]
